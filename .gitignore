@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+
+# Output folders
+gradio_outputs/
+input_images/
+output_images/
+
+# Hugging Face model cache
+.cache/
+
+# Zip outputs
+*.zip
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
